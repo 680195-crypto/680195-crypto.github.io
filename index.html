@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MovieZone - เว็บโซเชียลดูหนัง</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ff3c3c;
+    }
+
+    nav {
+      background-color: #222;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff3c3c;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .movie-card {
+      background-color: #1f1f1f;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.2s;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+    }
+
+    .movie-info {
+      padding: 10px;
+    }
+
+    .movie-info h3 {
+      margin: 0 0 5px;
+      font-size: 1.1em;
+      color: #ff3c3c;
+    }
+
+    .movie-info p {
+      margin: 0;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #1a1a1a;
+      color: #666;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MovieZone</h1>
+  <p>โซเชียลเน็ตเวิร์กสำหรับคอหนัง!</p>
+</header>
+
+<nav>
+  <a href="#">หน้าแรก</a>
+  <a href="#">หนังใหม่</a>
+  <a href="#">ยอดนิยม</a>
+  <a href="#">โปรไฟล์</a>
+</nav>
+
+<div class="container">
+  <h2>หนังแนะนำ</h2>
+  <div class="movie-grid">
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+1" alt="Movie 1">
+      <div class="movie-info">
+        <h3>ชื่อหนัง 1</h3>
+        <p>แอ็คชั่น | 2025</p>
+      </div>
+    </div>
+
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+2" alt="Movie 2">
+      <div class="movie-info">
+        <h3>ชื่อหนัง 2</h3>
+        <p>ดราม่า | 2024</p>
+      </div>
+    </div>
+
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+3" alt="Movie 3">
+      <div class="movie-info">
+        <h3>ชื่อหนัง 3</h3>
+        <p>ไซไฟ | 2023</p>
+      </div>
+    </div>
+
+    <!-- เพิ่มหนังได้อีกตามต้องการ -->
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 MovieZone. All rights reserved.
+</footer>
+
+</body>
+</html>
